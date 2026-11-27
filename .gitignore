@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pkl
+SMSSpamCollection
+notes.txt
+model.pkl
+vectorizer.pkl
+sms+spam+collection.zip
+readme
